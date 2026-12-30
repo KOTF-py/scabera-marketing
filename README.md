@@ -1,14 +1,10 @@
-<img src="ui/brand.png" width="72" alt="Scabera hat">
-
 # Scabera Marketing
 
 Choose from **72 built-in marketing skills** or just start a chat. Turn the reply into a post, story or banner you can edit and export. Use models on your computer, connect supported AI subscriptions or choose a different model for each step. No subscription is required for local models.
 
 [Take the tour](https://marketing.scabera.com/) · [Run on Windows](#run-on-windows) · [Browse the skills](skills/catalog.json)
 
-[Free for personal, noncommercial use](#personal-use) · [License](LICENSE)
-
-[Scabera](https://scabera.com/apps/marketing) · [The story](https://maouhoub.com/insights/why-i-built-scabera-marketing/) · [More projects](https://maouhoub.com/work/#scabera-marketing)
+[![Four starter workflows in Scabera Marketing for campaign launches, brand strategy, prospect pitches and weekly content](docs/images/workflows.png)](https://marketing.scabera.com/#tour)
 
 ## Why Scabera Marketing?
 
@@ -23,6 +19,10 @@ One of the last things I asked for was the simplest. I wanted to be able to open
 ![A local chat in Scabera Marketing beside an editable social post for a print swap](docs/images/marketing.png)
 
 *I ran Qwen 3.5 4B locally, then edited the copy in the design panel.*
+
+[Free for personal, noncommercial use](#personal-use) · [License](LICENSE)
+
+[Scabera](https://scabera.com/apps/marketing) · [The story](https://maouhoub.com/insights/why-i-built-scabera-marketing/) · [More projects](https://maouhoub.com/work/#scabera-marketing)
 
 ## Run on Windows
 
@@ -77,6 +77,8 @@ The snapshot stays in memory per brand until cleared or the window closes. A pre
 Choose **Design** in Studio and add your notes. Or choose **Create design** on a reply. Edit the words next to the conversation, try a different layout or bring in a photo from your computer. **Ask for changes** puts the copy back into chat for you to revise. Choose **Use this copy** on the reply you like.
 
 **Save version** keeps an editable copy with the project. **Export PNG** saves a square post (1080 × 1080), story (1080 × 1920) or banner (1600 × 900). The artwork uses built-in layouts or your own photo. No image service is required.
+
+![The Paper Club invitation exported as a square post, vertical story and wide banner](docs/images/export.png)
 
 ## Reuse a workflow
 
