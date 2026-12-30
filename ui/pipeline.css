@@ -1,0 +1,58 @@
+dialog:has(.pipe){width:min(980px,95vw);max-height:min(93dvh,880px)}
+.pipe{font-size:13px;overflow-wrap:anywhere}
+.pipe b{font-weight:600}
+.pipe h3{font-size:19px;margin-bottom:3px}
+.pipeWrap,.pipeFoot{flex-wrap:wrap}
+.pipeTop{color:var(--subtle);margin:0 0 16px}
+.pipeNav{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--soft);border:1px solid var(--line);margin-bottom:18px}
+.pipeNav button{flex:1;font-size:13px;gap:9px}
+.pipeNav button[aria-pressed=true]{background:var(--panel);color:var(--accent-ink);box-shadow:0 1px 5px #14211018}
+.pipeNav span{font-size:11px;padding:2px 6px;border-radius:5px;background:var(--pale);color:var(--accent-ink)}
+.pipeGrid{display:grid;grid-template-columns:minmax(190px,.72fr) minmax(0,2fr);align-items:start;gap:18px}
+.pipeList{display:grid;align-content:start;max-height:47vh;overflow:auto;gap:6px;padding:3px}
+.pipeList button{padding:14px;justify-content:space-between;border:1px solid transparent;border-radius:12px;overflow-wrap:anywhere}
+.pipeList button[aria-pressed=true],.pipeForm button[aria-pressed=true]{background:var(--pale);color:var(--accent-ink);border-color:var(--green)}
+.pipeList b,.pipeSheet>.between>b{font-size:15px}
+.pipeList small{margin:2px 0 8px;color:var(--subtle)}
+.pipeList em{font-size:12px;font-style:normal}
+.pipeSheet{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.pipeRoles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:17px 0}
+.pipeRoles>div{border:1px solid var(--line);border-radius:10px;padding:12px}
+.pipeRoles span,.pipeFoot span{display:flex;gap:5px;align-items:center;font-size:12px;color:var(--subtle)}
+.pipeRoles span{margin-top:5px;color:var(--warn)}
+.pipeRoles .known span{color:var(--accent-ink)}
+.pipeRoles svg,.pipeFoot svg{width:15px;height:15px;flex-shrink:0}
+.pipeRoles b,.pipeTouch b,.pipe th{text-transform:capitalize}
+.pipeCallout,.pipeCaution,.pipeError{border-radius:10px;background:var(--pale);color:var(--accent-ink);padding:13px 15px;line-height:1.55;margin-bottom:18px}
+.pipeCallout b{display:block;margin-bottom:2px}
+.pipeCaution,.pipeCallout.hold{background:var(--warn-bg);color:var(--warn)}
+.pipeError{background:var(--danger-bg);color:var(--danger);margin:0 22px 10px;overflow-wrap:anywhere}
+.pipeEvidence{max-height:205px;overflow:auto}
+.pipeTouch{display:grid;grid-template-columns:128px auto;gap:9px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.5}
+.pipeTouch span div{color:var(--subtle);font-size:12.5px}
+.pipeTouch:last-child{padding-bottom:0;border-bottom:0}
+.pipe table{width:100%;margin-bottom:18px;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.pipe th,.pipe td{text-align:right;border-bottom:1px solid var(--line);padding:10px 3px}
+.pipe tr>:first-child{text-align:left;width:20%}
+.pipe summary{cursor:pointer;color:var(--accent-ink);font-weight:500;padding:5px 0}
+.pipe details{line-height:1.65}
+.pipeForm label{font-size:12px;flex:1}
+.pipeForm textarea,.pipeForm input:not([hidden]),.pipe pre{display:block;padding:11px;border:1px solid var(--line);border-radius:10px;width:100%;background:var(--panel);margin:6px 0 10px}
+.pipeForm textarea:focus,.pipeForm input:focus{border-color:var(--focus)}
+.pipeForm textarea,.pipe pre{font:12px/1.58 Consolas,monospace;white-space:pre;overflow:auto}
+.pipe pre.pipeBrief{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 'Poppins',sans-serif}
+.pipeForm .pipeWrap{margin:9px 0}
+@media(max-width:790px){
+ .pipeGrid{grid-template-columns:1fr;gap:10px}
+ .pipeList{display:flex;max-height:155px}
+ .pipeList button{flex:0 0 175px;padding:9px}
+ .pipeSheet{padding:13px}
+ .pipeTouch{grid-template-columns:1fr;gap:3px}
+ .pipeRoles{grid-template-columns:repeat(auto-fit,minmax(126px,1fr))}
+ .pipeNav button{font-size:12px;padding:7px;gap:4px}
+ .pipeFoot span{display:none}
+ .pipeFoot{justify-content:flex-end}
+ .sectionTitle:has(.pipelineEntry){flex-wrap:wrap}
+}
+.pipeFoot>span{margin-right:auto}
+.pipeForm textarea[aria-label="Buyer checklist"]{white-space:pre-wrap;font:14px/1.6 Poppins,sans-serif;resize:vertical}

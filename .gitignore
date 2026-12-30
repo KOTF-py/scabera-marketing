@@ -1,0 +1,27 @@
+node_modules/
+build/
+portable/
+checks/
+*.log
+portable-code/
+portable-marketing/
+preview/checks/
+*.sqlite*
+*.db*
+*.key
+*.pem
+*.pfx
+.env*
+*.zip
+__pycache__/
+*.app/
+release/
+stages/
+*.bak
+*.dmp
+Local State
+*.token
+credentials/
+claude-usage.json
+claude-usage.json.*.tmp
+*backup-*/

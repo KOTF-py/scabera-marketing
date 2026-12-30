@@ -1,0 +1,60 @@
+Scabera Personal Use License
+Version 1.0
+
+Licensor: Reda Maouhoub, operating under the name Scabera
+Licensing contact: reda@scabera.com
+Effective date: 2026-12-29
+
+1. Scope
+
+This license covers the original source code, compiled code, documentation and other original materials the Licensor expressly supplies under this license with Scabera Marketing Personal or Scabera Code Personal (the Software). The Licensor grants only rights it controls. It does not cover private services, other editions, or third-party materials described in section 6.
+
+This license takes effect on the date shown above. “You” means an individual acting for yourself. Exercising rights granted by this license means you agree to these terms. Rights you already have by law or under a separate license do not depend on this agreement.
+
+2. Your personal rights
+
+Subject to these terms, the Licensor grants you a worldwide, royalty-free, nonexclusive, nontransferable license to read, download, copy, build, install, run, study and modify the Software for your own personal, noncommercial use. You may keep private backups and modified copies on devices you control. You may use the Software offline.
+
+Examples include learning to code, a student's own coursework, a hobby project, and experimenting with a fictional campaign for practice. You may share your own personal results, such as a sample campaign in a noncommercial portfolio, subject to section 5.
+
+3. When you need separate permission
+
+This license does not permit using the Software in a business, trade, profession, paid engagement or revenue-generating project. This includes work for an employer or client, freelance assignments, internal business operations, advertising a business, and creating sponsored or monetized content.
+
+Use by or on behalf of an organization also requires separate permission. This includes companies, schools, charities, public bodies and other groups, even if the work is unpaid. An individual's own coursework is different from a school deploying the Software for its staff or students.
+
+The purpose of the use controls, regardless of who owns the device or whether anyone pays for the Software itself. These limits apply to modified versions too. Before any use outside section 2, obtain a separate written license from the Licensor at the address above.
+
+4. Sharing, hosting and branding
+
+Keep this license and all copyright and attribution notices with your copies. You may share a link to the Licensor's authorized release. You may submit a proposed patch to the Licensor through a contribution channel the Licensor has opened, under any applicable contribution terms.
+
+If the Licensor publishes a repository on a hosting platform, this license leaves intact any rights that the Licensor grants through that platform's terms, including any rights to view and fork the repository there.
+
+Except as allowed above, you may not publish, distribute, sell, rent, sublicense or provide copies of the Software or a modified version to others. You may not offer it as a hosted service, shared installation or API for others. A separate written agreement may authorize these activities.
+
+No trademark rights are granted. You may accurately identify the Software. Do not imply that the Licensor produced, endorsed or supports a modified version.
+
+5. Your work and model output
+
+This license gives the Licensor no ownership of your prompts, files, brand materials, projects or model output. You do not have to publish your work or private changes. The restrictions on the purpose for which you use the Software still apply. Creating work for a paying client is a commercial use even if you deliver only the result.
+
+The license does not claim rights over independent work or promise that model output is accurate, protected by copyright or free of other parties' rights. If a result contains part of the Software, the applicable terms continue to cover that part.
+
+6. Other people's materials and services
+
+Third-party components, fonts, skill materials and other separately licensed works retain their own licenses. This license does not narrow permissions those licenses grant. See THIRD_PARTY_NOTICES.md and the accompanying license files. Models, runtimes and provider services you obtain separately are governed by their own terms. This license supplies no provider account, credits or model rights.
+
+7. Duration and termination
+
+The license for a copy continues for the duration of the relevant rights while you comply. If you breach these terms, stop the breach immediately. If you do not remedy it within 30 days after the Licensor gives you written notice, your rights under this license end. After termination, stop using the Software and remove copies you control, except where applicable law permits keeping them. Independent work and third-party rights are unaffected.
+
+An update may carry different terms. Those terms apply to the update and do not retroactively change the terms of a copy already licensed to you.
+
+8. Warranties, liability and mandatory rights
+
+To the extent permitted by applicable law, the Software is supplied as is, without warranties of merchantability, fitness for a particular purpose, noninfringement or uninterrupted operation. The Licensor promises no support or updates under this license. Review output and keep independent backups.
+
+To the extent permitted by applicable law, the Licensor is not liable for indirect or consequential loss, lost profits or lost data arising from use of the Software. Nothing in these terms limits liability that cannot lawfully be limited or excludes mandatory consumer protections or statutory software rights. If one provision cannot be enforced, the remaining provisions continue to the extent allowed by law.
+
+The Licensor reserves all rights in the Software that this license does not expressly grant.

@@ -1,0 +1,29 @@
+name: Feature request
+description: Explain a task you want to make easier in Scabera Marketing.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use a fictional example. For a security concern, read [SECURITY.md](https://github.com/KOTF-py/scabera-marketing/blob/main/SECURITY.md).
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      placeholder: I want to reuse an editing workflow for a new page without bringing over the previous brief.
+    validations:
+      required: true
+  - type: textarea
+    id: friction
+    attributes:
+      label: What gets in the way today?
+      description: Tell us what you tried and which step is difficult.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would success look like?
+      description: Give one example of a result you could check.
+    validations:
+      required: true

@@ -1,0 +1,10 @@
+.requestProgress{margin:10px 0 16px;font-size:12px;line-height:1.55;color:var(--subtle);overflow-wrap:anywhere}
+.requestPhases{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:12px;line-height:1.5;margin:0 0 7px}
+.requestPhases span{display:inline-flex;align-items:center;gap:4px;color:var(--muted)}
+.requestPhases [aria-current]{color:var(--accent-ink);font-weight:600}
+.requestPhases .past svg{color:var(--success)}
+.requestPhases time{color:var(--muted);font-variant-numeric:tabular-nums}
+.requestProgress.receiving .past{display:none}
+.requestProgress .longWait{margin-top:5px;color:var(--warn)}
+.requestTimes{color:var(--muted);font-size:12px;line-height:1.55}
+@media (prefers-reduced-motion:reduce){.requestProgress svg.spin{animation:none}}

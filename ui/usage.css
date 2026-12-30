@@ -1,0 +1,11 @@
+.quotaLine{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;column-gap:12px;row-gap:2px;overflow-wrap:anywhere}
+.quotaValue,.quotaTime{font-variant-numeric:tabular-nums;color:var(--muted)}
+.quotaValue b{color:var(--ink);font-weight:600}
+.quotaValue{white-space:nowrap}
+.meter .quotaTime small{font-size:11.5px}
+.provider .meter{margin:10px 0 15px;font-size:12px}
+.provider .meter progress{display:block;margin:7px 0}
+.usageItem .usageStatus,.provider .usageStatus{color:var(--muted);font-size:12px}
+.claudeUsage{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:12px;color:var(--muted)}
+.claudeUsage .link{display:inline-flex;align-items:center;gap:3px;padding:5px 0}
+.claudeUsage .link:hover{text-decoration:underline}

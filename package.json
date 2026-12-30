@@ -1,0 +1,36 @@
+{
+  "name": "scabera-marketing",
+  "version": "0.6.2",
+  "type": "module",
+  "main": "build/main.cjs",
+  "productName": "Scabera Marketing",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "scaberaPersonalOnly": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "electron .",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.mjs",
+    "stage:personal": "node scripts/package.mjs --stage",
+    "stage:mac": "node scripts/package-mac.mjs",
+    "verify:personal": "node scripts/verify-release.mjs"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "6.0.0",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "remark-gfm": "4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.8.2",
+    "esbuild": "0.28.2",
+    "resedit": "3.1.1",
+    "typescript": "7.1.2"
+  }
+}

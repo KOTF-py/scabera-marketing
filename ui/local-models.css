@@ -1,0 +1,29 @@
+.ggufPicker{--accent:var(--a,var(--green));--tint:color-mix(in srgb,var(--accent) 10%,transparent);font-size:13px;letter-spacing:-.012em;margin-top:10px}
+.ggufPicker .runtimeBar{display:flex;align-items:center;gap:12px;padding:12px 13px;background:var(--tint);border-radius:11px}
+.ggufPicker .runtimeBar.error,.ggufPicker .runtimeBar.unavailable{background:var(--warn-bg);--accent:var(--warn)}
+.runtimeStatus{min-width:0;flex:1;overflow-wrap:anywhere}
+.runtimeStatus strong{display:flex;align-items:center;gap:7px;color:var(--accent);font-weight:600;font-size:13px;line-height:1.45}
+.runtimeStatus time{font-weight:500;font-size:12px;font-variant-numeric:tabular-nums}
+.runtimeStatus span,.runtimeStatus small{display:block;font-size:12px;font-weight:500;margin-top:4px;line-height:1.5}
+.runtimeStatus span{font-weight:600}
+.runtimeProblem{padding:8px 0;color:var(--danger);font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+.ggufPicker p{font-size:12px;line-height:1.5;color:var(--muted);margin:10px 0 11px}
+.ggufPicker ul{padding:0;margin:0;list-style:none}
+.ggufPicker li{display:flex;gap:10px;justify-content:space-between;align-items:center;min-height:61px;padding:11px 1px;border-top:1px solid var(--line)}
+.ggufPicker .fileName{min-width:0;flex:1}
+.ggufPicker .fileName span{display:block;overflow-wrap:anywhere;line-height:1.4;font-weight:500;user-select:text}
+.ggufPicker .resident .fileName span{color:var(--accent);font-weight:600}
+.ggufPicker .fileName small{display:block;font-size:11.5px;margin-top:3px;color:var(--muted);line-height:1.4}
+.ggufPicker .fileActions{display:flex;align-items:center;gap:4px}
+.ggufPicker button{display:inline-flex;align-items:center;justify-content:center;flex:none;gap:3px;font:inherit;font-size:12px;font-weight:500;line-height:1.25;color:inherit;padding:7px 9px;border-radius:8px;background:transparent;white-space:nowrap;min-height:31px;border:1px solid transparent}
+.ggufPicker button.runtimeSelect{color:var(--muted);padding-inline:6px}
+.ggufPicker button.runtimeSelect[aria-pressed=true]{color:var(--accent);opacity:1}
+.ggufPicker button.runtimeSelect svg{width:13px;height:13px}
+.ggufPicker button.runtimeCancel,.ggufPicker button.runtimeUnload{border-color:color-mix(in srgb,var(--accent) 36%,transparent)}
+.ggufPicker button.runtimeLoad{min-width:60px;background:var(--accent);color:var(--bg);font-weight:600}
+.ggufPicker button.runtimeLoad:hover:not(:disabled){background:color-mix(in srgb,var(--accent) 85%,var(--bg));color:var(--bg)}
+.ggufPicker button.runtimeLoad:focus-visible{outline-offset:1px}
+.ggufPicker+details.studioKey{margin:0;border-top:1px solid var(--line);padding:11px 0 5px}
+.ggufPicker+details.studioKey summary{padding:3px 0;color:var(--muted)}
+.ggufPicker+details.studioKey summary:focus-visible{outline:2px solid var(--a,var(--green))}
+@media(max-height:600px){.ggufPicker li{padding-block:8px}.ggufPicker p{margin-block:7px}}

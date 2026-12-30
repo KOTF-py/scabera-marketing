@@ -1,0 +1,20 @@
+.firstModel{margin:2px 2px 12px;color:var(--ink);font-size:13px;line-height:1.55;border-radius:12px;border:1px solid var(--line);background:var(--panel);overflow-wrap:anywhere}
+.firstModel button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:32px;padding:5px 10px;font-size:12px;line-height:1.4;border-radius:8px;max-width:100%;font-weight:500;overflow-wrap:anywhere}
+.firstModel button svg{width:15px;height:15px;flex-shrink:0}
+.firstModel .setupToggle{width:100%;padding:10px 13px;font-size:14px;font-weight:600;justify-content:space-between}
+.firstModel .setupToggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.firstModel .setupChoices{display:flex;flex-wrap:wrap;gap:4px;padding:0 12px}
+.firstModel .setupChoices [aria-pressed=true]{color:var(--accent-ink);background:var(--pale)}
+.firstModel ol{list-style:decimal;margin:13px 15px 13px 30px;padding:0;color:var(--subtle);user-select:text}
+.firstModel li{margin:0 0 11px;padding-left:4px}
+.firstModel li::marker{font-weight:600;color:var(--accent-ink)}
+.firstModel .setupCopy{margin-top:5px;display:flex;align-items:center;flex-wrap:wrap;gap:4px;padding:2px 4px 2px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface)}
+.firstModel code{flex:1;min-width:0;font:12px/1.5 Consolas,monospace;letter-spacing:normal;color:var(--ink);user-select:all;white-space:pre-wrap}
+.firstModel .setupCopy button{padding:6px;min-width:32px;color:var(--accent-ink)}
+.firstModel .setupCopy span:not(:empty){font-size:12px;color:var(--subtle);padding-right:4px}
+.firstModel .setupActions{display:flex;flex-wrap:wrap;gap:8px;padding:0 13px}
+.firstModel .setupActions button{background:var(--surface);border:1px solid var(--line)}
+.firstModel .setupActions button:hover:not(:disabled){background:var(--pale)}
+.firstModel .setupActions .setupUse{background:var(--green);color:var(--on-green);border:0}
+.firstModel .setupActions .setupUse:hover:not(:disabled){background:var(--green-hover)}
+.firstModel .setupResult{font-size:12px;color:var(--subtle);padding:8px 14px 12px;user-select:text}

@@ -1,0 +1,48 @@
+name: Bug report
+description: Describe a problem you can reproduce with a small example.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. For a security or privacy problem, use [private reporting](https://github.com/KOTF-py/scabera-marketing/blob/main/SECURITY.md) instead.
+        Use fictional data. Keep prompts from real chats, tokens, local paths, account details, logs and backups out of this report.
+  - type: input
+    id: version
+    attributes:
+      label: Scabera Marketing version or commit
+      description: Check the version in the app’s license panel or in package.json.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and processor
+      placeholder: Windows 11 x64
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Model setup, if relevant
+      description: Give the client name and version and whether you used a local or cloud model. Leave out personal identifiers.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Start with a new project. Include the buttons you used and the smallest fictional input that reproduces the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: If you saw an error, include the relevant wording after removing private details.
+    validations:
+      required: true

@@ -1,0 +1,28 @@
+.mac header{padding-right:22px}
+header button.licenseLink{display:inline-flex;align-items:center;padding:7px 9px;gap:6px;color:var(--muted);font:500 12px/1.35 'Poppins',sans-serif;flex:none}
+header button.licenseLink svg{width:16px;height:16px}
+dialog:has(.licensePanel){width:min(710px,93vw)}
+.licensePanel{--tint:var(--accent-ink);--active:var(--pale);--edge:var(--line);--field:var(--surface);--faint:var(--muted);min-height:0;display:flex;flex-direction:column;margin:0 23px 20px;gap:13px;font-size:13px;letter-spacing:-.006em}
+.modal .licensePanel{margin:0}
+.licenseMeta,.licenseChoices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.licenseMeta{color:var(--faint);font-size:12px}
+.licenseMeta b{font-size:14px;color:var(--tint);font-weight:600}
+.licenseChoices{gap:4px;padding-top:1px}
+.licenseChoices button{font-size:12.5px;font-weight:500;line-height:1.3;padding:8px 11px;color:var(--faint)}
+.licenseChoices button[aria-pressed=true]{color:var(--tint);background:var(--active);font-weight:600}
+.legalDocument{overflow:auto;scrollbar-gutter:stable;user-select:text;max-height:min(55vh,530px);min-height:0;overscroll-behavior:contain;background:var(--field);border-radius:11px;border:1px solid var(--edge);padding:19px 14px 21px 21px;line-height:1.68;overflow-wrap:anywhere}
+.legalDocument:focus-visible{outline:2px solid var(--tint);outline-offset:2px}
+.legalDocument .licenseText{white-space:pre-wrap}
+.licenseText strong{font-weight:600;font-size:14px;color:var(--tint)}
+.legalDocument h1,.legalDocument h2{font:600 15px/1.4 'Poppins',sans-serif;letter-spacing:-.02em;color:var(--tint);margin:18px 0 7px}
+.legalDocument h1:first-child{font-size:18px;margin-top:0}
+.legalDocument p,.legalDocument ul{font-size:13px;line-height:1.65;margin:0 0 10px}
+.legalDocument ul{list-style:disc;padding-left:19px}
+.legalDocument li+li{margin-top:5px}
+.legalDocument table{border-collapse:collapse;table-layout:fixed;width:100%;font-size:12px;text-align:left}
+.legalDocument td,.legalDocument th{vertical-align:top;padding:7px;border:1px solid var(--edge)}
+.legalDocument th{background:var(--active)}
+.legalDocument code{font:12px/1.55 Consolas,monospace}
+.legalError{margin:16px;color:var(--muted)}
+@media(max-width:1060px){header button.licenseLink span{display:none}}
+@media(max-height:610px){.licensePanel{gap:8px;margin-bottom:14px}.legalDocument{padding:14px}}

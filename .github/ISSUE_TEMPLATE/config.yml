@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security or privacy problem privately
+    url: https://github.com/KOTF-py/scabera-marketing/blob/main/SECURITY.md
+    about: Read the private reporting instructions before sharing any details.
